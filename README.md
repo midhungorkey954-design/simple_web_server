@@ -22,5 +22,7 @@ Testing the webserver.
 
 # PROGRAM:
 # OUTPUT:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f64dac4a-85ca-4f1a-abe0-c0490c6ac26f" />
+
 # RESULT:
 The program for implementing simple webserver is executed successfully.
